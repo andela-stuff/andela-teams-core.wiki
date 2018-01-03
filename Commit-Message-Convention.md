@@ -9,3 +9,21 @@ Any line of the commit message cannot be longer than __100 characters!__ This al
 `<body>`  
 `<BLANK LINE>`  
 `<footer>`
+
+These rules are adopted from the [AngularJS commit convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/).
+
+#### Message Header
+
+The message header is a single line that contains succinct description of the change containing a __type__, an optional __scope__ and a __subject__.
+
+`<type>` This describes the kind of change that this commit is providing.
+
+* feat (feature)
+* fix (bug fix)
+* docs (documentation)
+* style (formatting, missing semi colons, …)
+* refactor
+* test (when adding missing tests)
+* chore (maintain)
+
+`<scope>` Scope can be anything specifying place of the commit change. For example __events, kafka, userModel, authorization, authentication, loginPage,__ etc...
