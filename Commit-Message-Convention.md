@@ -27,3 +27,9 @@ The message header is a single line that contains succinct description of the ch
 * chore (maintain)
 
 `<scope>` Scope can be anything specifying place of the commit change. For example __events, kafka, userModel, authorization, authentication, loginPage,__ etc...
+
+`<subject>` This is a very short description of the change.
+
+* use imperative, present tense: “change” not “changed” nor “changes”
+* don't capitalize first letter
+* no dot (.) at the end
