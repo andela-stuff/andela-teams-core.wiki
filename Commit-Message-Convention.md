@@ -13,6 +13,7 @@ Any line of the commit message cannot be longer than __100 characters!__ This al
 These rules are adopted from the [AngularJS commit convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/).
 
 #### Message Header
+-----
 
 The message header is a single line that contains succinct description of the change containing a __type__, an optional __scope__ and a __subject__.
 
@@ -33,3 +34,12 @@ The message header is a single line that contains succinct description of the ch
 * use imperative, present tense: “change” not “changed” nor “changes”
 * don't capitalize first letter
 * no dot (.) at the end
+
+#### Message Body
+-----
+
+* just as in `subject` use imperative, present tense: “change” not “changed” nor “changes”
+* includes motivation for the change and contrasts with previous behavior
+
+[http://365git.tumblr.com/post/3308646748/writing-git-commit-messages](http://365git.tumblr.com/post/3308646748/writing-git-commit-messages)  
+[http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
