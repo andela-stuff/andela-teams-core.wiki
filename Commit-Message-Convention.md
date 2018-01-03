@@ -43,3 +43,25 @@ The message header is a single line that contains succinct description of the ch
 
 [http://365git.tumblr.com/post/3308646748/writing-git-commit-messages](http://365git.tumblr.com/post/3308646748/writing-git-commit-messages)  
 [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+
+
+#### Message Footer
+-----
+
+Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
+
+`
+[(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
+`
+
+#### Message Example
+-----
+
+`
+feat(kafka): implement exactly once delivery
+
+- ensure every event published to kafka is delivered exactly once
+- implement error handling for failed delivery
+
+[Delivers #130635935]
+`
