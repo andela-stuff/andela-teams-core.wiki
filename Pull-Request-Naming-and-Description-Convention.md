@@ -21,3 +21,8 @@ The description of the PR should contain the following headings and correspondin
 #### Screenshots (if appropriate)
 #### Questions:
 ```
+
+#### PR Description Template
+-----
+
+![](https://github.com/andela/bestpractices/raw/master/img/git-naming.png)
