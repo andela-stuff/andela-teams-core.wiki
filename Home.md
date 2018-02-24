@@ -9,6 +9,6 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
     * [Branch Naming Conventions](Branch-Naming-Convention)
 
-    * [Commit Message Conventions](commit-message-conventions.md)
+    * [Commit Message Conventions](Commit-Message-Convention)
 
     * [Pull Request Naming and Description Convention](pr-conventions.md)
