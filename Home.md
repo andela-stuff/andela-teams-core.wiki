@@ -7,12 +7,12 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
 * Conventions
 
-    * [Branch Naming Conventions](Branch-Naming-Convention)
+    * [Branch Naming Conventions](Branch-Naming-Conventions)
 
-    * [Commit Message Conventions](Commit-Message-Convention)
+    * [Commit Message Conventions](Commit-Message-Conventions)
 
-    * [Pull Request Naming and Description Convention](Pull-Request-Naming-and-Description-Convention)
+    * [Pull Request Naming and Description Conventions](Pull-Request-Naming-and-Description-Conventions)
 
 * Appendix
 
-    * [Branch Naming Conventions](Branch-Naming-Convention)
+    * [Source Code References](Source-Code-References)
