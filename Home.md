@@ -15,6 +15,8 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
 * Designs
 
+    * [API Design](API-Design)
+
 * Appendix
 
     * [Source Code References](Source-Code-References)
