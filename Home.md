@@ -23,6 +23,10 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
     * [Checklist](Checklist)
 
+* Getting Started
+
+    * [Technology Stack](Technology-Stack)
+
 * Appendix
 
     * [Source Code References](Source-Code-References)
