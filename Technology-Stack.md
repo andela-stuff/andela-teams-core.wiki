@@ -11,14 +11,10 @@ To see how this project integrates with third party APIs see [Third Party Integr
 > [Chai BDD](http://chaijs.com/api/bdd/)
 
 ## Postgres
-> [Postgres Guide](http://postgresguide.com/)
-
-> [Postgres Tutorial](http://www.postgresqltutorial.com/)
-
-> [Getting Started with PostgreSQL on Mac OSX](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
-
-> [psql error](https://stackoverflow.com/questions/17633422/psql-fatal-database-user-does-not-exist)
-
+> [Postgres Guide](http://postgresguide.com/)  
+> [Postgres Tutorial](http://www.postgresqltutorial.com/)  
+> [Getting Started with PostgreSQL on Mac OSX](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)  
+> [psql error](https://stackoverflow.com/questions/17633422/psql-fatal-database-user-does-not-exist)  
 > how to enter the psql terminal: `psql -d template1`
 
 ## Sequelize
