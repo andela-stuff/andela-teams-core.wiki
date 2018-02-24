@@ -1,6 +1,6 @@
 Several technologies are represented in this project. The most significant ones are Node, Express, Postgres, Sequelize. This file list some resources I consulted to help me learn how to use those technologies.
 
-To see how this project integrates with third party APIs see [Third Party Integrations](Third Party Integrations).
+To see how this project integrates with third party APIs see [Third Party Integrations](Third-Party-Integrations).
 
 ## Cross-Tech
 > [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
