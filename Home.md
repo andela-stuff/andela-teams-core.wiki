@@ -7,7 +7,7 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
 * Conventions
 
-    * [Branch Naming Conventions](branch-naming-conventions.md)
+    * [Branch Naming Conventions](Branch-Naming-Convention)
 
     * [Commit Message Conventions](commit-message-conventions.md)
 
