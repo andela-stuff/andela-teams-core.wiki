@@ -8,9 +8,7 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 * Conventions
 
     * [Branch Naming Conventions](Branch-Naming-Conventions)
-
     * [Commit Message Conventions](Commit-Message-Conventions)
-
     * [Pull Request Naming and Description Conventions](Pull-Request-Naming-and-Description-Conventions)
 
 * Designs
@@ -20,7 +18,6 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 * Before You Contribute
 
     * [Contributing](https://github.com/andela-stuff/andela-teams-core/blob/master/contributing.md)
-
     * [Checklist](Checklist)
 
 * Getting Started
@@ -31,5 +28,4 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 * Appendix
 
     * [Source Code References](Source-Code-References)
-
     * [Miscellaneous](Miscellaneous)
