@@ -1,5 +1,3 @@
-## Pull Request Naming and Description Convention
-
 #### PR Title
 -----
 
