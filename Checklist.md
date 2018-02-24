@@ -31,4 +31,4 @@ This document lists some of the important steps to be taken when performing comm
 * Run tests.
 * Remember to add JsDoc to middleware.
 
-* *talk about creating and testing models*
+*talk about creating and testing models*
