@@ -19,6 +19,7 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
     * [Contributing](https://github.com/andela-stuff/andela-teams-core/blob/master/contributing.md)
     * [Checklist](Checklist)
+    * [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2138610)
 
 * Getting Started
 
