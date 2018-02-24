@@ -26,6 +26,7 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 * Getting Started
 
     * [Technology Stack](Technology-Stack)
+    * [Third Party Integrations](Third-Party-Integrations)
 
 * Appendix
 
