@@ -20,3 +20,5 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 * Appendix
 
     * [Source Code References](Source-Code-References)
+
+    * [Miscellaneous](Miscellaneous)
