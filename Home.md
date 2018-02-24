@@ -11,4 +11,4 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
     * [Commit Message Conventions](Commit-Message-Convention)
 
-    * [Pull Request Naming and Description Convention](pr-conventions.md)
+    * [Pull Request Naming and Description Convention](Pull-Request-Naming-and-Description-Convention)
