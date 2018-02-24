@@ -16,6 +16,10 @@ Written in ES6+, [babel](https://babeljs.io/) is used for transpiling down to ES
 
 This project Uses [eslint](https://eslint.org/) which was configured to use [Airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) rules for style checking.
 
+## Testing
+
+This project uses [Mocha](https://mochajs.org/), [Chai](http://chaijs.com/) and [Chai-Http](http://chaijs.com/plugins/chai-http/) for testing.
+
 ## Resources
 
 > * [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
