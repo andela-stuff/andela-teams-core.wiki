@@ -13,11 +13,15 @@ This project, `andela-teams-core`, is the core server for the `andela-teams` pro
 
     * [Pull Request Naming and Description Conventions](Pull-Request-Naming-and-Description-Conventions)
 
-    * [Checklist](Checklist)
-
 * Designs
 
     * [API Design](API-Design)
+
+* Before You Contribute
+
+    * [Contributing](https://github.com/andela-stuff/andela-teams-core/blob/master/contributing.md)
+
+    * [Checklist](Checklist)
 
 * Appendix
 
