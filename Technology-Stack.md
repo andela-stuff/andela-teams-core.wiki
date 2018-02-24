@@ -2,7 +2,7 @@ Several technologies are represented in this project. This document outlines the
 
 To see how this project integrates with third party APIs checkout [Third Party Integrations](Third-Party-Integrations).
 
-The back end implementation is built on [Node](https://nodejs.org/), using [Express](https://expressjs.com/) as the server and [Sequelize](http://docs.sequelizejs.com/) as the ORM for communicating with the [Postgres DB](https://www.postgresql.org/).
+This project is built on [Node](https://nodejs.org/), using [Express](https://expressjs.com/) as the server and [Sequelize](http://docs.sequelizejs.com/) as the ORM for communicating with the [Postgres DB](https://www.postgresql.org/).
 
 ## Cross-Tech
 > [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
