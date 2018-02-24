@@ -1,4 +1,4 @@
-Several technologies are represented in this project. The most significant ones are Node, Express, Postgres, Sequelize. This file list some resources I consulted to help me learn how to use those technologies.
+Several technologies are represented in this project. The back end implementation is built on [Node](https://nodejs.org/), using [Express](https://expressjs.com/) as the server and [Sequelize](http://docs.sequelizejs.com/) as the ORM for communicating with the [Postgres DB](https://www.postgresql.org/).
 
 To see how this project integrates with third party APIs checkout [Third Party Integrations](Third-Party-Integrations).
 
