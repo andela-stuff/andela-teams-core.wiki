@@ -6,23 +6,22 @@ To see how this project integrates with third party APIs checkout [Third Party I
 
 This project is built on [Node](https://nodejs.org/), using [Express](https://expressjs.com/) as the server and [Sequelize](http://docs.sequelizejs.com/) as the ORM for communicating with the [Postgres DB](https://www.postgresql.org/).
 
-#### Authentication and Code Base Organization
+## Authentication and Code Base Organization
 
 Written in ES6+, [babel](https://babeljs.io/) is used for transpiling down to ES5.
 
 [JWT](https://jwt.io/) is used for authentication. The package [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) is utilized.
 
-#### Style Checking and Best Practices
+## Style Checking and Best Practices
 
 This project Uses [eslint](https://eslint.org/) which was configured to use [Airbnb-base](https://www.npmjs.com/package/eslint-config-airbnb-base) rules for style checking.
 
-## Cross-Tech
-> [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
+## Resources
 
------
+> * [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
 
-## Chai
-> [Chai BDD](http://chaijs.com/api/bdd/)
+> * [Chai](http://chaijs.com/)
+> * [Chai BDD](http://chaijs.com/api/bdd/)
 
 ## Postgres
 > * [Postgres Guide](http://postgresguide.com/)
