@@ -39,7 +39,7 @@ A custom integration isn't the recommended way to go but we use it because the b
 
 To create a [custom bot](https://api.slack.com/custom-integrations/bot-users), navigate to [https://my.slack.com/services/new/bot](https://my.slack.com/services/new/bot).
 
-When the custom integration is saved, an API token will be generated for our custom bot. This token will be stored in the environment variable `SLACK_CUSTOM_BOT_TOKEN` (`process.env.SLACK_CUSTOM_BOT_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_TOKEN`.
+When the custom integration is added to the Slack workspace, an API token will be generated for our custom bot. This token will be stored in the environment variable `SLACK_CUSTOM_BOT_TOKEN` (`process.env.SLACK_CUSTOM_BOT_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_TOKEN`.
 
 Just like for user users, Slack also assigns member IDs to custom bots. We will also need to get the Slack-assigned member ID of our custom bot and store it in the environment variable `SLACK_CUSTOM_BOT_ID` (`process.env.SLACK_CUSTOM_BOT_ID`), which will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_ID`.
 
