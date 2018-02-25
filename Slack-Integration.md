@@ -37,7 +37,7 @@ Note that our app bot will be given the display name `@Andela Teams`.
 
 A custom integration isn't the recommended way to go but we use it because the bot created in a custom integration (which we shall call *custom bot*) is currently more powerful than the app bot. A custom bot can set the `topic` and `purpose` of a channel, which an app bot currently cannot do. See comparison between custom bot and app bot [here](https://api.slack.com/bot-users#bot_methods).
 
-To see how a custom bot is created, navigate to [https://api.slack.com/custom-integrations](https://api.slack.com/custom-integrations), and find the section __Listen for and respond to messages with a bot user__. Under that section, you will find the button `Set up a bot user` which will take you to a page where you can set up your custom bot.
+To create a [custom bot](https://api.slack.com/custom-integrations/bot-users), navigate to [https://my.slack.com/services/new/bot](https://my.slack.com/services/new/bot).
 
 When the custom integration is saved, an API token will be generated for our custom bot. This token will be stored in the environment variable `SLACK_CUSTOM_BOT_TOKEN` (`process.env.SLACK_CUSTOM_BOT_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_TOKEN`.
 
