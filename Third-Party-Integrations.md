@@ -1,4 +1,4 @@
-Several third party APIs are utilized by this project. The most significant ones are Slack, Github, Pivotal Tracker.
+Several third party APIs are utilized by this project. The most significant ones are [Slack](https://slack.com/), [Github](https://github.com/), [Pivotal Tracker](https://www.pivotaltracker.com/dashboard).
 
 To see the technology stack utilized by this project checkout [Technology Stack](Technology-Stack).
 
