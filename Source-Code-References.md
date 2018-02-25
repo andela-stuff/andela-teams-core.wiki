@@ -7,3 +7,5 @@ This document lists certain Github repositories I referenced during the executio
 * [https://github.com/zachang/HelloBooks](https://github.com/zachang/HelloBooks)
 
 * [https://github.com/tosmak16/HelloBooks](https://github.com/tosmak16/HelloBooks)
+
+* https://github.com/daddychukz/More-Recipes
