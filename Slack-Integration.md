@@ -1,3 +1,5 @@
+# Slack Integration
+
 This document briefly explains how this project integrates with [Slack](https://slack.com/).
 
 ## Why Slack Integration
@@ -17,11 +19,11 @@ A Slack app is the recommended way to integrate with Slack. Your Slack app can c
 
 When our Slack app is installed by an authorized personnel, 2 tokens will be generated: `OAuth Access Token` which is the access token derived from the authorized user that installed the app, and `Bot User OAuth Access Token` which is the access token for the bot contained in our Slack app (which we shall call *app bot*).
 
-`OAuth Access Token` will be stored in the environment variable `SLACK_USER_TOKEN` (`process.env.SLACK_USER_TOKEN`), and can also be accessed from the app's config object by calling `config.SLACK_USER_TOKEN`.
+`OAuth Access Token` will be stored in the environment variable `SLACK_USER_TOKEN` (`process.env.SLACK_USER_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_USER_TOKEN`.
 
-`Bot User OAuth Access Token` will be stored in the environment variable `SLACK_BOT_TOKEN` (`process.env.SLACK_BOT_TOKEN`), and can also be accessed from the app's config object by calling `config.SLACK_BOT_TOKEN`.
+`Bot User OAuth Access Token` will be stored in the environment variable `SLACK_BOT_TOKEN` (`process.env.SLACK_BOT_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_BOT_TOKEN`.
 
-Just like for user users, Slack also assigns member IDs to app bots. We will also need to get the Slack-assigned member ID of our app bot and store it in the environment variable `SLACK_BOT_ID` (`process.env.SLACK_BOT_ID`), which can also be accessed from the app's config object by calling `config.SLACK_BOT_ID`.
+Just like for user users, Slack also assigns member IDs to app bots. We will also need to get the Slack-assigned member ID of our app bot and store it in the environment variable `SLACK_BOT_ID` (`process.env.SLACK_BOT_ID`), which will also be accessible from the app's config object by calling `config.SLACK_BOT_ID`.
 
 Currently, a user is more powerful than a bot, and can do everything (as long as they are adequately authorized). So, to create channels, we will be using the `SLACK_USER_TOKEN`.
 
@@ -37,9 +39,9 @@ A custom integration isn't the recommended way to go but we use it because the b
 
 To see how a custom bot is created, navigate to [https://api.slack.com/custom-integrations](https://api.slack.com/custom-integrations), and find the section __Listen for and respond to messages with a bot user__. Under that section, you will find the button `Set up a bot user` which will take you to a page where you can set up your custom bot.
 
-When the custom integration is saved, an API token will be generated for our custom bot. This token will be stored in the environment variable `SLACK_CUSTOM_BOT_TOKEN` (`process.env.SLACK_CUSTOM_BOT_TOKEN`), and can also be accessed from the app's config object by calling `config.SLACK_CUSTOM_BOT_TOKEN`.
+When the custom integration is saved, an API token will be generated for our custom bot. This token will be stored in the environment variable `SLACK_CUSTOM_BOT_TOKEN` (`process.env.SLACK_CUSTOM_BOT_TOKEN`), and will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_TOKEN`.
 
-Just like for user users, Slack also assigns member IDs to custom bots. We will also need to get the Slack-assigned member ID of our custom bot and store it in the environment variable `SLACK_CUSTOM_BOT_ID` (`process.env.SLACK_CUSTOM_BOT_ID`), which can also be accessed from the app's config object by calling `config.SLACK_CUSTOM_BOT_ID`.
+Just like for user users, Slack also assigns member IDs to custom bots. We will also need to get the Slack-assigned member ID of our custom bot and store it in the environment variable `SLACK_CUSTOM_BOT_ID` (`process.env.SLACK_CUSTOM_BOT_ID`), which will also be accessible from the app's config object by calling `config.SLACK_CUSTOM_BOT_ID`.
 
 After a channel is created, we will invite our custom bot to the channel using its ID `SLACK_CUSTOM_BOT_ID`. Afterwards, our custom bot will be just like any other member of the channel, and can interact with other channel members.
 
