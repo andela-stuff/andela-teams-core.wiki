@@ -45,7 +45,7 @@ Just like for user users, Slack also assigns member IDs to custom bots. We will 
 
 After a channel is created, we will invite our custom bot to the channel using its ID `SLACK_CUSTOM_BOT_ID`. Afterwards, our custom bot will be just like any other member of the channel, and can interact with other channel members.
 
-Custom bots cannot create channels but can set channels' purposes and topics. So, for for setting a channel's purpose and topic, we will be using the `SLACK_CUSTOM_BOT_TOKEN`.
+Custom bots cannot create channels but can set channels' purposes and topics. So, for setting a channel's purpose and topic, we will be using the `SLACK_CUSTOM_BOT_TOKEN`.
 
 Note that our app bot will be given the display name `@Andela Teams Admin`.
 
