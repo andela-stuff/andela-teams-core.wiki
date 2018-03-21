@@ -7,6 +7,7 @@ This project, `andela-teams-core`, is the core server for the `Andela Teams` pro
 
 * Conventions
 
+    * https://github.com/andela/engineering-playbook/tree/master/5.%20Developing/Conventions
     * [Branch Naming Conventions](Branch-Naming-Conventions)
     * [Commit Message Conventions](Commit-Message-Conventions)
     * [Pull Request Naming and Description Conventions](Pull-Request-Naming-and-Description-Conventions)
