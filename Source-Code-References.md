@@ -1,5 +1,7 @@
 This document lists certain Github repositories I referenced during the execution of this project.
 
+* https://github.com/q-ode/shigoto
+
 * https://github.com/bahdcoder/more-recipes
 
 * https://github.com/dinobi/Bootcamp-LOS-24-POSTIT
