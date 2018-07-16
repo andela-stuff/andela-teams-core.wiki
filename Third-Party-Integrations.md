@@ -3,6 +3,9 @@ Several third party APIs are utilized by this project. The most significant ones
 To see the technology stack utilized by this project checkout [Technology Stack](Technology-Stack).
 
 ## Github
+> * [Github API](https://api.github.com/)
+> * [Github API Documentation](https://developer.github.com/)
+> * [Github Integration](Github-Integration)
 
 ## Pivotal Tracker
 
