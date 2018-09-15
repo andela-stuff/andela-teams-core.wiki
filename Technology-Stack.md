@@ -38,7 +38,6 @@ This project uses [JsDoc](http://usejsdoc.org/) for (exportable) code comments.
 
 > * [Chai BDD](http://chaijs.com/api/bdd/)
 
-> * [Swagger UI tutorial](http://idratherbewriting.com/learnapidoc/pubapis_swagger.html)
-> * [swagger-jsdoc](https://github.com/Surnet/swagger-jsdoc/blob/HEAD/docs/GETTING-STARTED.md)
+> * [NODE-Express REST API Documentation with POSTMAN, APIMATIC, and Swagger-UI-Express](https://medium.com/@idrisadetunmbi/node-express-rest-api-documentation-through-postman-apimatic-and-swagger-ui-express-7fb7c7895882)
 
 > * [JSDoc-Style-Guide](https://github.com/shri/JSDoc-Style-Guide)
