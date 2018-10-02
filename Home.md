@@ -11,6 +11,7 @@ This project, `andela-teams-core`, is the core server for the `Andela Teams` pro
     * [Branch Naming Conventions](Branch-Naming-Conventions)
     * [Commit Message Conventions](Commit-Message-Conventions)
     * [Pull Request Naming and Description Conventions](Pull-Request-Naming-and-Description-Conventions)
+    * [Pivotal Tracker Story Convention](https://github.com/andela/workdey/wiki/Pivotal-Tracker-Story-Convention)
 
 * Designs
 
