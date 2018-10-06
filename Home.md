@@ -16,6 +16,7 @@ This project, `andela-teams-core`, is the core server for the `Andela Teams` pro
 * Designs
 
     * [API Design](API-Design)
+    * [Pivotal Tracker Story Design](Pivotal-Tracker-Story-Design)
 
 * Before You Contribute
 
