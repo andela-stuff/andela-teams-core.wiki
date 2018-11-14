@@ -29,10 +29,10 @@ This project uses [JsDoc](http://usejsdoc.org/) for (exportable) code comments.
 ## Resources
 
 > * [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
-
-> * [Postgres Guide](http://postgresguide.com/)
-> * [Postgres Tutorial](http://www.postgresqltutorial.com/)  
+  
 > * [Getting Started with PostgreSQL on Mac OSX](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
+> * [Postgres Tutorial](http://www.postgresqltutorial.com/)
+> * [Postgres Guide](http://postgresguide.com/)
 
 > * [Sequelize](http://docs.sequelizejs.com/manual/index.html)
 
