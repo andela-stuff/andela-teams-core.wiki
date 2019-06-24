@@ -31,7 +31,7 @@ This project uses [JsDoc](http://usejsdoc.org/) for (exportable) code comments.
 > * [Getting Started with Node, Express and Postgres Using Sequelize](https://scotch.io/tutorials/getting-started-with-node-express-and-postgres-using-sequelize)
   
 > * [Getting Started with PostgreSQL on Mac OSX](https://www.codementor.io/engineerapart/getting-started-with-postgresql-on-mac-osx-are8jcopb)
-    > * [psql error](https://stackoverflow.com/questions/17633422/psql-fatal-database-user-does-not-exist)
+>     * [psql error](https://stackoverflow.com/questions/17633422/psql-fatal-database-user-does-not-exist)
 > * [Postgres Tutorial](http://www.postgresqltutorial.com/)
 > * [Postgres Guide](http://postgresguide.com/)
 
